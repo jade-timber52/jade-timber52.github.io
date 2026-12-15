@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国小鲜肉吃小鲜肉的大logo_新锐青年品牌标志设计_潮流视觉标识</title>
+<meta name="description" content="中国小鲜肉吃小鲜肉的大logo创作现场，聚焦新锐青年品牌标志设计、潮流视觉标识与IP形象焕新，分享大logo的绘制思路、配色逻辑与落地案例。">
+<meta name="keywords" content="中国小鲜肉吃小鲜肉的大logo,青年品牌标志设计,潮流视觉标识,IP形象设计">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xiaoxianrou-logo.cn/">
+<meta property="og:title" content="中国小鲜肉吃小鲜肉的大logo_新锐青年品牌标志设计_潮流视觉标识">
+<meta property="og:description" content="聚焦新锐青年品牌标志设计与潮流视觉标识，记录中国小鲜肉吃小鲜肉的大logo的创作过程与落地案例。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141a26;
+  --ink-2:#2b3446;
+  --muted:#5b6577;
+  --brand:#e8452f;
+  --brand-2:#ff8a3d;
+  --brand-soft:#ffeadf;
+  --blue:#1f4fbf;
+  --line:#e3e7ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(20,26,38,.08);
+  --shadow-lg:0 18px 48px rgba(20,26,38,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.5px;
+  line-height:1.2;max-width:42vw;
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;
+  font-size:1.1rem;font-weight:900;letter-spacing:-1px;
+  box-shadow:0 6px 16px rgba(232,69,47,.35);
+}
+.logo-text{color:var(--ink)}
+.logo-text span{color:var(--brand)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;color:var(--ink-2);
+}
+.site-nav ul{
+  display:flex;align-items:center;gap:1.3rem;
+  list-style:none;margin:0;padding:0;font-size:.94rem;font-weight:600;
+}
+.site-nav a{position:relative;padding:.25rem 0;color:var(--ink-2);transition:color .2s}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand);transition:width .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand)}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{width:100%}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff!important;padding:.5rem 1rem!important;border-radius:999px;
+  box-shadow:0 8px 20px rgba(232,69,47,.28);
+}
+.nav-cta::after{display:none}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,138,61,.22),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(31,79,191,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:#b5301f;
+  border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand);
+  animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.5}}
+h1{
+  font-size:clamp(1.75rem,4.4vw,3rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{color:var(--muted);font-size:clamp(.98rem,1.6vw,1.08rem);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.7rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(232,69,47,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,69,47,.38)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.5rem;list-style:none;margin:0;padding:0}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--ink);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);background:#fff}
+.hero-visual figcaption{
+  position:absolute;bottom:.8rem;left:.9rem;right:.9rem;
+  background:rgba(20,26,38,.72);color:#fff;font-size:.8rem;
+  padding:.45rem .8rem;border-radius:999px;text-align:center;backdrop-filter:blur(4px);
+}
+.badge-float{
+  position:absolute;top:-12px;right:-8px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.5rem .8rem;font-size:.78rem;font-weight:700;color:var(--ink-2);
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.4rem;
+}
+.badge-float i{color:var(--brand);font-style:normal}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:60ch;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,3vw,2rem);line-height:1.35;margin:0 0 .7rem}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* ===== Filter bar ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;min-width:min(240px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(232,69,47,.14)}
+.empty-tip{color:var(--muted);font-size:.9rem;padding:.6rem 0}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#d7dcea}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1f7}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.74rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.75rem;font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:#b5301f;font-weight:700}
+
+/* ===== Article / list rows ===== */
+.case-list{display:grid;gap:1rem}
+.case-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:92px 1fr auto;
+  gap:1rem;align-items:center;transition:border-color .2s,box-shadow .2s;
+}
+.case-item:hover{border-color:#d7dcea;box-shadow:var(--shadow)}
+.case-item .num{
+  font-size:1.6rem;font-weight:900;color:#e7ebf3;line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+.case-item h3{margin:0 0 .25rem;font-size:1.02rem}
+.case-item p{margin:0;color:var(--muted);font-size:.88rem}
+.case-item .date{font-size:.8rem;color:#8b94a6;white-space:nowrap}
+
+/* ===== Split feature ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.split .copy h2{margin-top:0}
+.split .copy p{color:var(--muted)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-weight:900;font-size:.78rem;
+  display:grid;place-items:center;margin-top:.22rem;
+}
+
+/* ===== Process ===== */
+.process{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.5rem;font-weight:900;color:var(--brand);margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{color:var(--brand);font-size:1.15rem;transition:transform .25s;line-height:1}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* ===== Quote / CTA ===== */
+.cta-panel{
+  background:linear-gradient(135deg,#141a26,#20305a);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-panel h2{color:#fff;margin-top:0}
+.cta-panel p{color:#c3cce0;margin:0 0 1.2rem}
+.cta-panel .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+.cta-panel .btn-ghost:hover{background:rgba(255,255,255,.18);border-color:#fff;color:#fff}
+.cta-side{display:grid;gap:.7rem}
+.mini-note{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:.8rem 1rem;font-size:.86rem;color:#dbe2f0;
+}
+
+/* ===== Footer ===== */
+footer{background:#141a26;color:#aeb8cc;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.6fr 1fr 1fr}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a:hover{color:var(--brand-2)}
+.footer-brand p{font-size:.88rem;max-width:34ch;margin:.6rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;
+}
+
+/* ===== Utilities ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--ink);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.6rem 4vw 1rem}
+  .site-nav ul li{border-bottom:1px solid var(--line)}
+  .site-nav ul li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:.75rem 0}
+  .nav-cta{display:inline-block;text-align:center;margin-top:.6rem}
+  .case-item{grid-template-columns:1fr;gap:.5rem}
+  .case-item .num{font-size:1.2rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中国小鲜肉吃小鲜肉的大logo 首页">
+      <span class="logo-mark" aria-hidden="true">鲜</span>
+      <span class="logo-text">小鲜肉吃小鲜肉<span>的大logo</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选标识</a></li>
+        <li><a href="#craft">设计解析</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#contact">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">新锐青年品牌视觉现场</span>
+        <h1>中国小鲜肉吃小鲜肉的大logo，把<em>青年气质</em>画成一枚看得见的大标志</h1>
+        <p class="hero-lead">中国小鲜肉吃小鲜肉的大logo是一组围绕青年品牌标志设计展开的视觉实践：从角色图像、笔画连带到字形骨架，把潮流视觉标识做成可以放大、可以延展、可以长期使用的品牌资产。我们记录每一次草图、配色与落地，让大logo既能远看有气势，近看有细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看标识案例</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><b>7</b><span>年青年视觉实践</span></li>
+          <li><b>210+</b><span>大logo 方案落地</span></li>
+          <li><b>46</b><span>合作青年品牌</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=70" alt="中国小鲜肉吃小鲜肉的大logo 视觉设计工作台上摊开的大标志草图与配色卡" width="1000" height="667" loading="eager">
+          <figcaption>标识草图 → 字形骨架 → 大面积色块，一枚大logo的诞生过程</figcaption>
+        </figure>
+        <div class="badge-float"><i>●</i> 本周新增 12 组新稿</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2>精选大logo 作品集</h2>
+        <p>以下案例均围绕中国小鲜肉吃小鲜肉的大logo的视觉母题展开，涵盖字形标志、角色标志与图章式标志三类方向，可按标签筛选或直接检索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="字形" type="button">字形标志</button>
+        <button class="chip" data-filter="角色" type="button">角色标志</button>
+        <button class="chip" data-filter="图章" type="button">图章标志</button>
+        <div class="search-box">
+          <input id="workSearch" type="search" placeholder="搜索标识名称或关键词" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-tag="字形">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=70" alt="字形驱动的中国小鲜肉吃小鲜肉的大logo 主视觉，橙红色块与粗笔画结合" width="800" height="500" loading="lazy">
+            <span class="tag">字形标志</span>
+          </div>
+          <div class="card-body">
+            <h3>鲜·行书骨架大标志</h3>
+            <p>以行书的连带笔势重构字形，把「鲜」的右半部拉成上扬的大弧度，远看是一枚完整的印记，近看能辨认笔画起收笔的力度。</p>
+            <div class="card-meta">
+              <span>2026 · 图形规范</span>
+              <button class="like-btn" type="button" data-likes="128">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="角色化的中国小鲜肉吃小鲜肉的大logo 图形，圆润脸型与夸张大嘴造型" width="800" height="500" loading="lazy">
+            <span class="tag">角色标志</span>
+          </div>
+          <div class="card-body">
+            <h3>小鲜肉角色徽章</h3>
+            <p>把人物表情压缩成几何面，再用一个大开口的轮廓承接品牌名，角色与字标互为负形，在圆形与方形裁切下都保持辨识。</p>
+            <div class="card-meta">
+              <span>2026 · IP 形象</span>
+              <button class="like-btn" type="button" data-likes="96">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="图章">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?auto=format&fit=crop&w=800&q=70" alt="图章式中国小鲜肉吃小鲜肉的大logo，外圈做旧质感与中心大字组合" width="800" height="500" loading="lazy">
+            <span class="tag">图章标志</span>
+          </div>
+          <div class="card-body">
+            <h3>大圆章·青年印记</h3>
+            <p>外圈环形排布年份与用途说明，中心放大主字，形成便于印刷与烫金的图章结构，适合联名周边与包装封口使用。</p>
+            <div class="card-meta">
+              <span>2026 · 联名授权</span>
+              <button class="like-btn" type="button" data-likes="74">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="字形">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=70" alt="扁平几何风格的中国小鲜肉吃小鲜肉的大logo，蓝色与橙色对比配色" width="800" height="500" loading="lazy">
+            <span class="tag">字形标志</span>
+          </div>
+          <div class="card-body">
+            <h3>双色块·扁平切角标</h3>
+            <p>用两枚大色块切出字形的外轮廓，去掉一切渐变与描边，保证在小尺寸图标与大幅海报上都保持清晰的结构边界。</p>
+            <div class="card-meta">
+              <span>2026 · 图标系统</span>
+              <button class="like-btn" type="button" data-likes="61">♥ <span>61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="青年人物形象与中国小鲜肉吃小鲜肉的大logo 结合的应用海报" width="800" height="500" loading="lazy">
+            <span class="tag">角色标志</span>
+          </div>
+          <div class="card-body">
+            <h3>人物张力·竖版大标</h3>
+            <p>以竖版构图承托竖排字标，人物轮廓与字标共用一条中线，让大logo在户外灯箱上更有纵向的视觉牵引力。</p>
+            <div class="card-meta">
+              <span>2026 · 空间应用</span>
+              <button class="like-btn" type="button" data-likes="53">♥ <span>53</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="图章">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=70" alt="印刷工艺质感的中国小鲜肉吃小鲜肉的大logo，压凹与烫金效果示意" width="800" height="500" loading="lazy">
+            <span class="tag">图章标志</span>
+          </div>
+          <div class="card-body">
+            <h3>压凹烫金·质感大标</h3>
+            <p>同一枚大logo在不同材质上给出三套方案：纸面压凹、金属烫金、透明贴转移，确保线下物料的统一观感。</p>
+            <div class="card-meta">
+              <span>2026 · 工艺手册</span>
+              <button class="like-btn" type="button" data-likes="88">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=70" alt="设计师在屏幕上调整中国小鲜肉吃小鲜肉的大logo 的曲线与字距" width="900" height="600" loading="lazy">
+      </figure>
+      <div class="copy">
+        <span class="kicker">Design Notes</span>
+        <h2>为什么大logo要「放大看」也「缩小看」都成立</h2>
+        <p>中国小鲜肉吃小鲜肉的大logo的核心难点不在单张画面，而在尺度跨度。同一枚标志要出现在三厘米的封口贴、三米的门店招牌和三十米的户外灯箱上，笔画粗细、负形比例与色彩对比都必须提前锁定，否则放大后轮廓松散，缩小后细节糊成一团。</p>
+        <p>我们在每一枚大logo定稿前都会做四轮尺度测试：图标态、印刷态、招牌态与远眺态。测试不通过就回到骨架层重画，而不是靠后期描边补救。</p>
+        <ul class="checklist">
+          <li><strong>骨架优先</strong>：先确定字形的重心与负形开口，再决定装饰元素的位置。</li>
+          <li><strong>单色可读</strong>：所有标识先做黑白版本，确认单色下依然能被识别。</li>
+          <li><strong>色彩克制</strong>：主色不超过两种，辅助色只用于状态区分与信息层级。</li>
+          <li><strong>延展可算</strong>：给出最小使用尺寸、安全边距与禁用示例，避免应用期走形。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>一枚大logo 的四步落地流程</h2>
+        <p>从关键词输入到规范交付，每一步都有可核对的中间产物，方便品牌方在早期就参与判断，减少返工。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>关键词与气质定位</h3>
+          <p>拆解品牌所属行业、目标人群与使用场景，输出一页气质关键词卡，确定是锐利、圆润还是厚重。</p>
+        </div>
+        <div class="step">
+          <h3>骨架草图与方向收敛</h3>
+          <p>手绘不少于二十组骨架草图，从中挑出三条可行路径，再转成矢量稿做第一轮尺度测试。</p>
+        </div>
+        <div class="step">
+          <h3>字形与图形精修</h3>
+          <p>调整笔画起收、字间距与图形开口，锁定负形比例，同时完成单色版与反白版。</p>
+        </div>
+        <div class="step">
+          <h3>规范交付与延展</h3>
+          <p>输出最小尺寸、安全边距、配色数值、禁用示例与常用物料示意，形成可直接分发的标识手册。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2>青年品牌与大logo 的动态资讯</h2>
+        <p>记录中国小鲜肉吃小鲜肉的大logo在联名、展览与城市空间中的最新应用，也分享潮流视觉标识的排版与制作经验。</p>
+      </div>
+      <div class="case-list">
+        <article class="case-item">
+          <div class="num">01</div>
+          <div>
+            <h3>年度标识展：从草图墙到大logo 装置</h3>
+            <p>现场以一面十二米长的草图墙开场，把早期手绘稿与最终矢量稿并置，观众可以沿着一条时间线看清一枚大logo的取舍过程。</p>
+          </div>
+          <div class="date">2026-11-28</div>
+        </article>
+        <article class="case-item">
+          <div class="num">02</div>
+          <div>
+            <h3>联名系列发布：图章式标识的三次迭代</h3>
+            <p>联名周边沿用图章结构，但在第三版中收窄了外圈环文，使中心主字在直径两厘米的封口贴上依然有足够的呼吸空间。</p>
+          </div>
+          <div class="date">2026-11-12</div>
+        </article>
+        <article class="case-item">
+          <div class="num">03</div>
+          <div>
+            <h3>门店招牌实测：夜间照明下的大logo 对比度</h3>
+            <p>我们在三处门店做了夜间照明测试，发现暖白光下橙色偏黄，最终把主色降低了约百分之六的明度，保持白天夜间的观感一致。</p>
+          </div>
+          <div class="date">2026-10-30</div>
+        </article>
+        <article class="case-item">
+          <div class="num">04</div>
+          <div>
+            <h3>青年创作者开放日：标识草图的公开评审</h3>
+            <p>开放日邀请六位青年创作者现场讲解草图画法，评审重点放在负形开口与重心位置，而非装饰元素的多少。</p>
+          </div>
+          <div class="date">2026-10-18</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于大logo 的常见问答</h2>
+        <p>整理品牌方在标识设计启动前最常提出的问题，点击任意问题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">中国小鲜肉吃小鲜肉的大logo 为什么强调「大」？<span class="icon">+</span></button>
+          <div class="faq-a"><p>因为大logo真正的考验是尺度跨度。只有在足够大的展示条件下，字形的骨架、负形的开口与色块的边界才会被彻底暴露；把大尺度的结构先做扎实，缩到小尺寸时才有可读性，反过来则往往做不到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">一枚标识从启动到交付通常需要多久？<span class="icon">+</span></button>
+          <div class="faq-a"><p>常规节奏是四到六周：一周做关键词与气质定位，一到两周完成骨架草图与方向收敛，两到三周用于精修与尺度测试，最后一周整理规范与延展示意。若涉及多语言版本或跨城市物料，通常再增加一到两周。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么先做单色版，再考虑配色？<span class="icon">+</span></button>
+          <div class="faq-a"><p>单色版排除了颜色带来的干扰，能直接检验轮廓、笔画粗细与负形比例是否成立。如果一枚标识离开颜色就辨认不出结构，说明书里的配色只是掩盖结构问题，后续在压凹、烫金、刺绣等工艺上都会吃亏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">角色化的标识会不会限制品牌延展？<span class="icon">+</span></button>
+          <div class="faq-a"><p>关键看角色的抽象程度。把人物表情压缩到几何面，保留识别性最强的两三个特征，角色就能在标识、图标、贴纸与动态表情之间自由切换。真正限制延展的是过度写实的细节，而不是角色本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">标识规范手册里最不能省略的部分是什么？<span class="icon">+</span></button>
+          <div class="faq-a"><p>最小使用尺寸与安全边距。这两项决定了标识在各种物料上是否会被压扁、贴边或与相邻元素打架。其次才是配色数值与禁用示例，它们负责保证不同供应商制作出来的成品观感一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>有新的标识想法？从一次关键词沟通开始</h2>
+          <p>告诉我们品牌所在行业、目标人群与主要使用场景，我们会先给出一页气质关键词卡与三条方向，确认后再进入草图阶段。</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <a class="btn btn-primary" href="mailto:studio@xiaoxianrou-logo.cn">发送需求邮件</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给同事</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <div class="mini-note"><strong>沟通周期</strong>：一般 1 个工作日内回复，先聊方向再谈方案。</div>
+          <div class="mini-note"><strong>交付内容</strong>：矢量源文件、单色版、反白版、配色数值与标识手册。</div>
+          <div class="mini-note"><strong>适配场景</strong>：门店招牌、包装封口、联名周边与城市空间展陈。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="中国小鲜肉吃小鲜肉的大logo">
+          <span class="logo-mark" aria-hidden="true">鲜</span>
+          <span class="logo-text" style="color:#fff">小鲜肉吃小鲜肉<span>的大logo</span></span>
+        </a>
+        <p>专注青年品牌标志设计与潮流视觉标识，把中国小鲜肉吃小鲜肉的大logo做成可放大、可缩小、可长期使用的品牌资产。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#works">精选标识</a></li>
+          <li><a href="#craft">设计解析</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>邮箱：studio@xiaoxianrou-logo.cn</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国小鲜肉吃小鲜肉的大logo · 青年品牌视觉标识实践</span>
+      <span>图片素材来自公开图库，仅作视觉示意</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中国小鲜肉吃小鲜肉的大logo",
+  "description": "聚焦新锐青年品牌标志设计、潮流视觉标识与IP形象焕新的视觉实践平台。",
+  "url": "https://www.xiaoxianrou-logo.cn/",
+  "logo": "https://www.xiaoxianrou-logo.cn/logo.png",
+  "email": "studio@xiaoxianrou-logo.cn",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "studio@xiaoxianrou-logo.cn",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中国小鲜肉吃小鲜肉的大logo",
+  "url": "https://www.xiaoxianrou-logo.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiaoxianrou-logo.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 1. 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // 2. 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 3. 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(btn.getAttribute('data-likes'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.setAttribute('data-likes', num - 1);
+        span.textContent = num - 1;
+      } else {
+        btn.classList.add('liked');
+        btn.setAttribute('data-likes', num + 1);
+        span.textContent = num + 1;
+      }
+    });
+  });
+
+  // 4. FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      item.parentElement.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+      });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  // 5. Toast 提示
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 6. 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  // 7. 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可将地址发送给同事');
+    }
+  });
+
+  // 8. 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
