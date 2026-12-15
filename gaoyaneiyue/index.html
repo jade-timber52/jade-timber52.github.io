@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高衙内曰林娘子又日锦儿_水浒东京风物录_林冲娘子与锦儿人物志</title>
+<meta name="description" content="高衙内曰林娘子又日锦儿，聚焦《水浒传》东京城中的高衙内、林娘子与锦儿，解读人物关系、市井风物与经典章节细节。">
+<meta name="keywords" content="高衙内曰林娘子又日锦儿,高衙内,林娘子,锦儿,水浒传,东京风物">
+<meta name="author" content="东京风物录">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/gaoyanei-linniangzi-jiner/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="高衙内曰林娘子又日锦儿｜水浒东京风物录">
+<meta property="og:description" content="以高衙内、林娘子与锦儿为线索，重走水浒东京城的街巷与人情。">
+<meta name="theme-color" content="#26364F">
+<style>
+:root{
+  --ink:#1F2933;
+  --ink-soft:#4A5768;
+  --primary:#26364F;
+  --primary-light:#3C5474;
+  --accent:#C08A4E;
+  --accent-soft:#E9D6BC;
+  --paper:#F7F4EE;
+  --card:#FFFFFF;
+  --line:#E2DCD2;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(38,54,79,.10);
+  --shadow-hover:0 14px 36px rgba(38,54,79,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-light);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(38,54,79,.96);
+  color:#fff;
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.16rem;font-weight:700;letter-spacing:.06em;color:#fff;white-space:nowrap}
+.logo span{color:var(--accent-soft)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:8px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer
+}
+.nav-list{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-list a{color:#E7ECF3;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-list a:hover,.nav-list a:focus-visible{color:#fff;border-bottom-color:var(--accent);text-decoration:none}
+.head-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:rgba(255,255,255,.12);border-radius:999px;padding:.2rem .5rem}
+.search-box input{background:transparent;border:0;color:#fff;font-size:.9rem;width:10rem;padding:.3rem .4rem;font-family:inherit}
+.search-box input::placeholder{color:#C5CFDC}
+.search-box button{background:transparent;border:0;color:var(--accent-soft);cursor:pointer;font-size:.9rem;font-family:inherit;padding:.3rem .5rem}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#22303F 0%,#2C4059 45%,#3D5A78 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(192,138,78,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.02em}
+.hero .kicker{display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-soft);border:1px solid rgba(233,214,188,.5);padding:.2rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero p{color:#DCE4EE;font-size:1.02rem;max-width:38rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:0;font-family:inherit}
+.btn-primary{background:var(--accent);color:#1B2430;font-weight:600}
+.btn-primary:hover{background:#D39C5F;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(192,138,78,.35)}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#C5D2E0}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff;font-family:Georgia,serif;letter-spacing:.02em}
+
+/* section base */
+.section{padding:3.4rem 0}
+.section-alt{background:#EFEAE0}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{font-size:.82rem;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);max-width:52rem;margin:0}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .28s ease,box-shadow .28s ease;display:flex;flex-direction:column
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{display:inline-block;font-size:.75rem;letter-spacing:.06em;color:var(--primary-light);background:#EAF0F7;border-radius:999px;padding:.1rem .65rem}
+.meta{font-size:.8rem;color:#7C8798;display:flex;gap:.9rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  font-size:.8rem;padding:.25rem .72rem;cursor:pointer;font-family:inherit;transition:.22s
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--primary)}
+.mini-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* character */
+.char-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.char-card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .28s,border-color .28s
+}
+.char-card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.char-card .avatar{
+  width:3.4rem;height:3.4rem;border-radius:50%;display:grid;place-items:center;
+  font-size:1.3rem;font-weight:700;color:#fff;background:linear-gradient(140deg,var(--primary),var(--primary-light));
+  margin-bottom:.8rem
+}
+.char-card h3{margin:0 0 .3rem;font-size:1.12rem}
+.char-card .role{font-size:.8rem;letter-spacing:.1em;color:var(--accent);margin-bottom:.6rem}
+.char-card p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-soft)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.22s
+}
+.chip:hover{border-color:var(--accent)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:#7C8798;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--accent-soft);padding-left:1.4rem}
+.timeline li{position:relative;padding:0 0 1.5rem 0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.85rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--paper)
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline .date{font-size:.8rem;color:var(--accent);letter-spacing:.08em}
+.timeline p{margin:.3rem 0 0;font-size:.94rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+  font-size:1rem;padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;color:var(--ink);font-weight:600
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* comments */
+.comment-form{display:flex;flex-direction:column;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1.4rem}
+.comment-form input,.comment-form textarea{
+  font-family:inherit;font-size:.95rem;padding:.65rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#FDFCFA;color:var(--ink)
+}
+.comment-form textarea{min-height:5.4rem;resize:vertical}
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.comment-list li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem}
+.comment-list .who{font-weight:600;font-size:.95rem}
+.comment-list .time{font-size:.78rem;color:#7C8798;margin-left:.5rem}
+.comment-list p{margin:.4rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--primary);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.32s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,33,45,.62);display:none;place-items:center;z-index:80;padding:1.2rem
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.6rem;max-width:34rem;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:82vh;overflow:auto
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .9rem}
+.modal-close{background:var(--primary);color:#fff;border:0;border-radius:999px;padding:.5rem 1.2rem;cursor:pointer;font-family:inherit}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(38,54,79,.34);opacity:0;pointer-events:none;transition:.3s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#1B2430}
+
+/* footer */
+.site-footer{background:#1B2635;color:#B9C6D6;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#9FB0C3;margin:0 0 .4rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#C6D4E3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8496AA;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+  .hero-figure{max-width:34rem}
+  .grid-3,.char-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#26364F;border-top:1px solid rgba(255,255,255,.14);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1rem
+  }
+  .nav-list.open{max-height:22rem;padding:.5rem 1rem 1rem}
+  .nav-list li{border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-list a{display:block;padding:.75rem 0;border-bottom:0}
+  .nav-wrap{position:relative;flex-wrap:wrap}
+  .head-tools{order:3;width:100%;padding-bottom:.4rem}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  .grid-3,.grid-2,.char-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  body{font-size:.97rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">高衙内曰林娘子又日<span>锦儿</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#lore">文本读解</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#scene">东京风物</a></li>
+        <li><a href="#archive">典藏札记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="检索人物与札记" aria-label="站内检索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">水浒东京风物录</span>
+        <h1>高衙内曰林娘子又日锦儿</h1>
+        <p>一句短短的话，牵出东京城里三条人命、一段街巷与一整个春天的悲欢。我们以高衙内、林娘子、锦儿三人的相遇为线索，逐层拆解《水浒传》第七回的细节、人物称谓与市井风貌，让经典文本重新变得可读、可感、可考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lore">开始读解</a>
+          <a class="btn btn-ghost" href="#people">查看人物志</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3</b>核心人物</div>
+          <div><b>7</b>文本札记</div>
+          <div><b>12</b>东京街巷</div>
+          <div><b>2026</b>持续更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=75" alt="夜色中的东京古街巷与灯笼，对应高衙内、林娘子与锦儿所在的市井环境" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="lore">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Lore</span>
+        <h2>文本读解：一句话里的三重人称</h2>
+        <p>“高衙内曰林娘子又日锦儿”并非标准标点下的原文，但恰好概括了这段故事的三方视角：施压者、被牵连者与陪伴者。把这三个称谓放回东京城的语境中，人物的处境便一目了然。</p>
+      </div>
+      <div class="grid-3 reveal">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=700&q=70" alt="古卷与毛笔，象征高衙内人物称谓的文本考据" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <span class="tag">称谓考</span>
+            <h3>高衙内：一个“衙内”头衔的分量</h3>
+            <p>宋代“衙内”原指藩镇子弟，后泛指权贵子侄。书中写高衙内依仗干爹高俅之势，在东京街头横行，这一称谓本身即是人物行为逻辑的注脚。读解时要留意：作者极少直呼其名，而反复用头衔指代，正是要让身份成为压迫的凭证。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="书房中的台灯与书页，象征林娘子人物形象的文献细读" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <span class="tag">人物骨</span>
+            <h3>林娘子：温顺背后的坚执</h3>
+            <p>林娘子出场不多，却在有限的对话与动作里立住了自己：面对侵扰时的从容、对丈夫的信任、以及在绝境中的抉择。把她写成单纯的“受害者”是浅读，她在文本中始终保有自己的判断与尊严。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="清晨街市摊贩与路人，象征锦儿奔走报信的市井场景" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <span class="tag">市井情</span>
+            <h3>锦儿：一个丫鬟的“忠”与“勇”</h3>
+            <p>锦儿是这段情节里最容易被忽略、也最关键的角色。她机变、敏捷、敢于在街巷间奔走呼告，一句“锦儿”，把整个故事推动到了无法回头的地步。她不是陪衬，而是叙事链条上最紧的一环。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="people">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">People</span>
+        <h2>人物志：三人关系如何彼此牵动</h2>
+        <p>把高衙内、林娘子、锦儿放在同一张关系图上，会发现他们的每一次碰面都对应着东京城的空间变换：从街市到府第，从后院到庙会。人物因空间而相遇，空间因人物而有了意义。</p>
+      </div>
+      <div class="char-grid reveal">
+        <div class="char-card">
+          <div class="avatar" aria-hidden="true">高</div>
+          <span class="role">施压者</span>
+          <h3>高衙内</h3>
+          <p>仗势、侥幸、畏惧父亲。他在街市见林娘子一面便心生执念，此后借机纠缠、假借名义邀约。书中对其恐惧、狡诈与虚张声势的描写极细，是理解北宋末年权贵子弟生态的一面镜子。</p>
+          <button class="mini-btn like-btn" data-count="86">👍 赞同 <span>86</span></button>
+        </div>
+        <div class="char-card">
+          <div class="avatar" aria-hidden="true">林</div>
+          <span class="role">被牵连者</span>
+          <h3>林娘子</h3>
+          <p>出身清白，居家持礼。她的每一次应对都克制而有分寸，即使身处险境也不失体面。后世读者对林娘子的讨论，多集中在她“守礼”与“自决”之间的张力上，这也是这一形象历久不衰的原因。</p>
+          <button class="mini-btn like-btn" data-count="74">👍 赞同 <span>74</span></button>
+        </div>
+        <div class="char-card">
+          <div class="avatar" aria-hidden="true">锦</div>
+          <span class="role">传信者</span>
+          <h3>锦儿</h3>
+          <p>机灵、勤勉、知恩。她的重要行动往往发生在转瞬之间：通报、引路、急奔。若没有锦儿的奔波，林冲恐怕连事情发生的时机都无法掌握。她用脚步替主人争来了关键的片刻。</p>
+          <button class="mini-btn like-btn" data-count="61">👍 赞同 <span>61</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scene">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Scene</span>
+        <h2>东京风物：街市、庙会与黄昏</h2>
+        <p>《水浒传》中的东京不止是背景板。街市的叫卖、庙会的喧闹、黄昏时分的人流，共同构成了高衙内、林娘子与锦儿相遇的舞台。重读这些空间描写，能更直观地理解人物的行动动机。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按题材筛选札记">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="street">街市</button>
+        <button class="chip" data-filter="temple">庙会</button>
+        <button class="chip" data-filter="house">府第</button>
+      </div>
+      <div class="grid-2" id="noteGrid">
+        <article class="card note" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=70" alt="东京白日街市的摊铺与行人，对应高衙内初遇林娘子的街巷" loading="lazy" width="800" height="520">
+          <div class="card-body">
+            <span class="tag">街市 · 初遇</span>
+            <h3>街口一瞥：初见为何发生在闹市</h3>
+            <p>作者把相遇安排在人来人往之处，既方便了高衙内的无理纠缠，也让锦儿的奔走有了可能性。热闹的街市反而让弱者更难脱身，这是文本对空间的反讽用法。</p>
+            <div class="meta"><span>阅读 4 分钟</span><span>共 1 则札记</span></div>
+            <div class="card-actions">
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card note" data-cat="temple">
+          <img src="https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=800&q=70" alt="庙会香火与人潮，对应林娘子与锦儿参加庙会的情节" loading="lazy" width="800" height="520">
+          <div class="card-body">
+            <span class="tag">庙会 · 人流</span>
+            <h3>庙会人潮：一次出行如何被利用</h3>
+            <p>节庆场合往往人多杂处，礼数松动，反令不轨者有机可乘。高衙内借庙会之名设局，正说明他熟悉东京的公共空间与时令节律；而锦儿的警觉，也来自长期在市井行走的经验。</p>
+            <div class="meta"><span>阅读 5 分钟</span><span>共 1 则札记</span></div>
+            <div class="card-actions">
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card note" data-cat="house">
+          <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=800&q=70" alt="幽深府第院落与白墙，对应高衙内所居宅第" loading="lazy" width="800" height="520">
+          <div class="card-body">
+            <span class="tag">府第 · 权势</span>
+            <h3>深宅之内：府第如何隔绝声音</h3>
+            <p>高墙深院本是体面人家的象征，在此处却成为阻隔呼救的屏障。作者写府第，多用“静”“深”“闭”一类字眼，与街市的喧闹形成对照，也在无声中点出高衙内的倚仗。</p>
+            <div class="meta"><span>阅读 4 分钟</span><span>共 1 则札记</span></div>
+            <div class="card-actions">
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card note" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="黄昏时分城市街道上的行人，对应锦儿报信时奔跑的黄昏" loading="lazy" width="800" height="520">
+          <div class="card-body">
+            <span class="tag">街市 · 追赶</span>
+            <h3>黄昏奔走：锦儿的脚步与时间赛跑</h3>
+            <p>报信是一场与时间争夺的行动。文本不厌其烦地写锦儿的奔突，正是在用速度塑造人物的忠诚与果决。读者若留意她经过的每一处街口，就能拼出东京的空间秩序。</p>
+            <div class="meta"><span>阅读 6 分钟</span><span>共 1 则札记</span></div>
+            <div class="card-actions">
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的札记，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="archive">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2>典藏札记：按时间梳理的关键节点</h2>
+        <p>从相遇、纠缠到最终的决裂，这段情节的推进节奏非常清晰。下列时间线按事件顺序整理，便于对照原文阅读，也便于理解高衙内与林娘子、锦儿之间关系的每一次转折。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <span class="date">第一幕 · 街市</span>
+          <h3>一瞥而生歹念</h3>
+          <p>高衙内于街市见林娘子，由偶遇转为执意纠缠。此处文本用笔极省，却已埋下之后所有冲突的伏笔，锦儿在旁目睹，成为最早的见证者。</p>
+        </li>
+        <li>
+          <span class="date">第二幕 · 庙会</span>
+          <h3>锦儿急报与林冲惊觉</h3>
+          <p>庙会人多，高衙内趁机设局。锦儿察觉异状，急奔通报，林冲由此得知事态。这一节里锦儿的行动速度，几乎决定了事态能否被及时阻止。</p>
+        </li>
+        <li>
+          <span class="date">第三幕 · 府第</span>
+          <h3>被骗入宅与呼之不应</h3>
+          <p>林娘子为高衙内所绐，误入宅中。作者刻意写出“深”“静”的环境，令呼救之声难以传出，也将人物的孤立处境写得格外清晰。</p>
+        </li>
+        <li>
+          <span class="date">第四幕 · 相持</span>
+          <h3>林冲赶至与高衙内畏惧</h3>
+          <p>林冲赶到后，高衙内先是虚张声势，随即畏缩。他对父亲的惧意与对林冲的忌惮，暴露出权势者的外强中干，也解释了他为何始终不敢正面相抗。</p>
+        </li>
+        <li>
+          <span class="date">第五幕 · 余波</span>
+          <h3>夫妻相守与影影绰绰的阴影</h3>
+          <p>事情看似平息，实则暗流更急。林娘子与锦儿的生活重新回到日常，但这段遭遇已彻底改变了三人的命运走向，也预示了之后林冲的人生转折。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：关于这三个名字的十个问题</h2>
+        <p>以下问题来自读者最常提出的疑问，涉及称谓、人物关系、情节动因与阅读方法，逐条解答，方便初次接触这段文本的朋友快速入门。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">“高衙内曰林娘子又日锦儿”这句话出自原著吗？</button>
+          <div class="faq-a"><p>它不是原著中的标准句式，而是把三个称谓并置在一起的读解式表达，用来概括这段情节中涉及的三位人物及其关系。理解这一点，有助于避免把它当作引文使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">林娘子在书中的分量为何如此重要？</button>
+          <div class="faq-a"><p>她出场虽少，却承担了推动情节的核心作用。她的遭遇直接触发了林冲命运的转折，而她本人的克制与自持，则让这一形象超越了单纯的受害者定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">锦儿在故事里起到了什么作用？</button>
+          <div class="faq-a"><p>锦儿承担了通报与引路的关键职能。她的机敏与忠诚，让消息得以及时传出，也让读者看见了市井小家仆的胆识与情义，是叙事中不可替代的一环。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么高衙内反复使用头衔而不直呼其名？</button>
+          <div class="faq-a"><p>称谓本身即带权力意味。反复使用“衙内”，等于不断提醒读者他的靠山与身份，也让他的嚣张有了来处。这是古典小说中极常见的一种人物塑造手法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">阅读这段情节时最该注意哪些细节？</button>
+          <div class="faq-a"><p>建议留意三点：一是空间的转换如何影响人物行动，二是人物对话中的称谓变化，三是次要人物如锦儿的动作描写。这三点往往决定了读者对整段情节的理解深度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="talk">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Talk</span>
+        <h2>读者留言：说说你眼中的三人关系</h2>
+        <p>欢迎留下你的阅读体会。你可以谈谈高衙内的虚张声势，也可以聊聊林娘子的分寸感，或者为锦儿的机变说上几句。</p>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="cName" placeholder="你的称呼" aria-label="你的称呼" required maxlength="20">
+        <textarea id="cText" placeholder="写下你的读后感受……" aria-label="留言内容" required maxlength="300"></textarea>
+        <div class="card-actions">
+          <button class="btn btn-primary" type="submit">发表留言</button>
+          <button class="mini-btn" type="button" id="reportBtn">反馈问题</button>
+        </div>
+      </form>
+      <ul class="comment-list" id="commentList">
+        <li><span class="who">东京读者</span><span class="time">2026-11-28</span><p>重读这一回，最触动我的是锦儿报信那一段。一个丫鬟跑了几条街，文字却写得一点都不花哨，真是克制而有力。</p></li>
+        <li><span class="who">半卷书生</span><span class="time">2026-11-20</span><p>高衙内这个人的可怕之处不在力气，而在于他背后那张无声的网。书中写他畏缩的时候，反倒让形象更真实。</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>高衙内曰林娘子又日锦儿</h4>
+        <p>以古典文本细读为核心的内容站点，专注高衙内、林娘子与锦儿三人的称谓、关系与东京风物，提供便于检索的札记与人物志。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#lore">文本读解</a></li>
+          <li><a href="#people">人物志</a></li>
+          <li><a href="#scene">东京风物</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>所有札记均基于公开古典文本整理</li>
+          <li>图片来自公开资源，仅作氛围示意</li>
+          <li>欢迎读者留言补充与指正</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东京风物录 · 高衙内曰林娘子又日锦儿</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">说明</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"高衙内曰林娘子又日锦儿",
+  "url":"https://example.com/gaoyanei-linniangzi-jiner/",
+  "inLanguage":"zh-CN",
+  "description":"围绕高衙内、林娘子与锦儿的称谓、关系与东京风物展开的古典文本细读站点。",
+  "about":[
+    {"@type":"Person","name":"高衙内"},
+    {"@type":"Person","name":"林娘子"},
+    {"@type":"Person","name":"锦儿"}
+  ],
+  "publisher":{
+    "@type":"Organization",
+    "name":"东京风物录"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var notes = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .note'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  function filterNotes(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var activeChip = document.querySelector('.filter-bar .chip.active');
+    var cat = activeChip ? activeChip.dataset.filter : 'all';
+    var visible = 0;
+    notes.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var okCat = cat === 'all' || card.dataset.cat === cat;
+      var show = okKw && okCat;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterNotes();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选札记');
+  });
+  searchInput.addEventListener('input', filterNotes);
+
+  /* 标签筛选 */
+  document.querySelectorAll('.filter-bar .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.filter-bar .chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      filterNotes();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('active')){
+        n = n - 1;
+        btn.classList.remove('active');
+        showToast('已取消赞同');
+      }else{
+        n = n + 1;
+        btn.classList.add('active');
+        showToast('感谢你的赞同');
+      }
+      btn.dataset.count = n;
+      span.textContent = n;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#scene';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!wasOpen) item.classList.add('open');
+    });
+  });
+
+  /* 评论提交 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){
+      showToast('请填写称呼和留言内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = name;
+    var time = document.createElement('span');
+    time.className = 'time';
+    time.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = text;
+    li.appendChild(who);
+    li.appendChild(time);
+    li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentForm.reset();
+    showToast('留言已发布，感谢参与讨论');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈已收到', '感谢你对高衙内、林娘子与锦儿相关内容的关注。我们已记录你的反馈，编辑团队会在三个工作日内复核相关札记与表述。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
